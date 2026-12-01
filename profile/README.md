@@ -4,7 +4,7 @@
   <a href="https://memorinth.app"><b>Website</b></a> ·
   <a href="https://memorinth.app/blog"><b>Blog</b></a> ·
   <a href="https://x.com/memorinth"><b>X</b></a> ·
-  <a href="https://bsky.app/profile/did:plc:2bgbi4j3b5w4sspawz4elgee"><b>Bluesky</b></a>
+  <a href="https://bsky.app/profile/memorinth.bsky.social"><b>Bluesky</b></a>
 </p>
 
 ### Your agents forget everything between sessions. Memorinth fixes that.
